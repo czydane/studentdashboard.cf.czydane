@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Profile</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Dark mode configuration -->
+    <script>
+        tailwind.config = {
+            darkMode: "class"
+        };
+    </script>
+
+    <link rel="stylesheet" href="/CSS FILES/StudentDashboard/style.css">
+</head>
+
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white">
+
+    <div class="flex min-h-screen">
+
+        <!-- ==============================
+             SIDEBAR
+             ============================== -->
+        <aside id="sidebar"
+            class="sidebar fixed lg:static z-50 w-64 h-screen
+                   bg-blue-900 text-white
+                   -translate-x-full lg:translate-x-0
+                   transition-transform duration-300">
+
+            <div class="p-6 border-b border-blue-700">
+
+                <h1 class="text-xl font-bold">
+                    🎓 Student Portal
+                </h1>
+
+                <p class="text-sm text-blue-200">
+                    BSIT 2B
+                </p>
+
+            </div>
+
+            <nav class="p-4 space-y-2">
+
+                <a href="/HTML FILES/StudentDashboard/index.html" class="nav-link">
+                    🏠 Dashboard
+                </a>
+
+                <a href="/HTML FILES/StudentDashboard/profile.html" class="nav-link active">
+                    👤 Student Profile
+                </a>
+
+                <a href="/HTML FILES/StudentDashboard/subjects.html" class="nav-link">
+                    📚 Subjects
+                </a>
+
+                <a href="/HTML FILES/StudentDashboard/grades.html" class="nav-link">
+                    📊 Grades & GPA
+                </a>
+
+                <a href="/HTML FILES/StudentDashboard/schedule.html" class="nav-link">
+                    🗓️ Class Schedule
+                </a>
+
+                <a href="/HTML FILES/StudentDashboard/notification.html" class="nav-link">
+                    🔔 Notifications
+                </a>
+
+            </nav>
+
+            <div class="absolute bottom-0 w-full p-4">
+
+                <button onclick="toggleDarkMode()"
+                    class="w-full p-3 rounded-lg bg-blue-800 hover:bg-blue-700">
+                    🌙 Dark Mode
+                </button>
+
+            </div>
+
+        </aside>
+
+
+        <!-- ==============================
+             MAIN CONTENT
+             ============================== -->
+        <main class="flex-1">
+
+            <header
+                class="bg-white dark:bg-gray-800 p-4
+                       border-b dark:border-gray-700">
+
+                <button onclick="toggleSidebar()"
+                    class="lg:hidden text-2xl">
+                    ☰
+                </button>
+
+                <h1 class="text-xl font-bold inline ml-3">
+                    👤 Student Profile
+                </h1>
+
+            </header>
+
+
+            <!-- Profile Content -->
+            <section class="p-4 sm:p-6 lg:p-8">
+
+                <div class="max-w-4xl mx-auto">
+
+                    <!-- Profile Header -->
+                    <div class="bg-white dark:bg-gray-800
+                                rounded-xl shadow p-6 mb-6">
+
+                        <div class="flex flex-col md:flex-row
+                                    items-center gap-6">
+
+                            <!-- Profile Picture -->
+                            <div class="w-32 h-32 rounded-full
+                                        bg-blue-600 text-white
+                                        flex items-center justify-center
+                                        text-5xl font-bold">
+
+                                C
+
+                            </div>
+
+                            <div class="text-center md:text-left">
+
+                                <h2 class="text-2xl font-bold">
+                                    Czidane Joilse Felizardo
+                                </h2>
+
+                                <p class="text-gray-500">
+                                    Bachelor of Science in Information Technology
+                                </p>
+
+                                <p class="text-gray-500">
+                                    BSIT 2B
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Personal Information -->
+                    <div class="bg-white dark:bg-gray-800
+                                rounded-xl shadow p-6">
+
+                        <h2 class="text-xl font-bold mb-6">
+                            Personal Information
+                        </h2>
+
+                        <!-- CSS Grid -->
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Full Name
+                                </p>
+
+                                <p class="font-semibold">
+                                    Czidane Joilse Felizardo
+                                </p>
+                            </div>
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Student ID
+                                </p>
+
+                                <p class="font-semibold">
+                                    2026-BSIT-001
+                                </p>
+                            </div>
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Program
+                                </p>
+
+                                <p class="font-semibold">
+                                    BS Information Technology
+                                </p>
+                            </div>
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Section
+                                </p>
+
+                                <p class="font-semibold">
+                                    BSIT 2B
+                                </p>
+                            </div>
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Year Level
+                                </p>
+
+                                <p class="font-semibold">
+                                    2nd Year
+                                </p>
+                            </div>
+
+                            <div>
+                                <p class="text-sm text-gray-500">
+                                    Status
+                                </p>
+
+                                <p class="font-semibold text-green-600">
+                                    Active
+                                </p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/JavaScript FILES/StudentDashboard/script.js"></script>
+
+</body>
+</html>

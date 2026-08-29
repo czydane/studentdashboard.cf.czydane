@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Subjects</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class"
+        };
+    </script>
+
+    <link rel="stylesheet" href="/CSS FILES/StudentDashboard/style.css">
+
+</head>
+
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white">
+
+<div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside id="sidebar"
+        class="sidebar fixed lg:static z-50 w-64 h-screen
+               bg-blue-900 text-white
+               -translate-x-full lg:translate-x-0
+               transition-transform">
+
+        <div class="p-6 border-b border-blue-700">
+
+            <h1 class="text-xl font-bold">
+                🎓 Student Portal
+            </h1>
+
+            <p class="text-sm text-blue-200">
+                BSIT 2B
+            </p>
+
+        </div>
+
+        <nav class="p-4 space-y-2">
+
+            <a href="/HTML FILES/StudentDashboard/index.html" class="nav-link">
+                🏠 Dashboard
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/profile.html" class="nav-link">
+                👤 Student Profile
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/subjects.html" class="nav-link active">
+                📚 Subjects
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/grades.html" class="nav-link">
+                📊 Grades & GPA
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/schedule.html" class="nav-link">
+                🗓️ Class Schedule
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/notification.html" class="nav-link">
+                🔔 Notifications
+            </a>
+
+        </nav>
+
+        <div class="absolute bottom-0 w-full p-4">
+
+            <button onclick="toggleDarkMode()"
+                class="w-full p-3 rounded-lg bg-blue-800">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main -->
+    <main class="flex-1">
+
+        <header
+            class="bg-white dark:bg-gray-800 p-4
+                   border-b dark:border-gray-700">
+
+            <button onclick="toggleSidebar()"
+                class="lg:hidden text-2xl">
+                ☰
+            </button>
+
+            <h1 class="inline ml-3 text-xl font-bold">
+                📚 Subject List
+            </h1>
+
+        </header>
+
+
+        <section class="p-4 sm:p-6 lg:p-8">
+
+            <h2 class="text-2xl font-bold mb-2">
+                Current Subjects
+            </h2>
+
+            <p class="text-gray-500 mb-6">
+                Subjects enrolled for the current semester.
+            </p>
+
+
+            <!-- CSS GRID -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+
+                <!-- Subject 1 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        📊
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Quantitative Methods
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        CIT 204
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+
+                <!-- Subject 2 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        💻
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Web Development
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        IT 202
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+
+                <!-- Subject 3 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        🧑‍💻
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Programming 2
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        CC 204
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+
+                <!-- Subject 4 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        🗂️
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Data Structures
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        CC 205
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+
+                <!-- Subject 5 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        🧮
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Discrete Mathematics
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        CIT 203
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+
+                <!-- Subject 6 -->
+                <div class="subject-card">
+
+                    <div class="text-4xl">
+                        🏃
+                    </div>
+
+                    <h3 class="text-lg font-bold mt-4">
+                        Physical Fitness
+                    </h3>
+
+                    <p class="text-blue-600 font-semibold">
+                        PATHFIT
+                    </p>
+
+                    <p class="text-sm text-gray-500 mt-2">
+                        3 Units
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/JavaScript FILES/StudentDashboard/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <!-- Responsive viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Grades and GPA</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: "class"
+        };
+    </script>
+
+    <link rel="stylesheet" href="/CSS FILES/StudentDashboard/style.css">
+
+</head>
+
+<body class="bg-gray-100 text-gray-800 dark:bg-gray-900 dark:text-white">
+
+<div class="flex min-h-screen">
+
+    <!-- Sidebar -->
+    <aside id="sidebar"
+        class="sidebar fixed lg:static z-50 w-64 h-screen
+               bg-blue-900 text-white
+               -translate-x-full lg:translate-x-0
+               transition-transform">
+
+        <div class="p-6 border-b border-blue-700">
+
+            <h1 class="text-xl font-bold">
+                🎓 Student Portal
+            </h1>
+
+            <p class="text-sm text-blue-200">
+                BSIT 2B
+            </p>
+
+        </div>
+
+        <nav class="p-4 space-y-2">
+
+            <a href="/HTML FILES/StudentDashboard/index.html" class="nav-link">
+                🏠 Dashboard
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/profile.html" class="nav-link">
+                👤 Student Profile
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/subjects.html" class="nav-link">
+                📚 Subjects
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/grades.html" class="nav-link active">
+                📊 Grades & GPA
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/schedule.html" class="nav-link">
+                🗓️ Class Schedule
+            </a>
+
+            <a href="/HTML FILES/StudentDashboard/notification.html" class="nav-link">
+                🔔 Notifications
+            </a>
+
+        </nav>
+
+        <div class="absolute bottom-0 w-full p-4">
+
+            <button onclick="toggleDarkMode()"
+                class="w-full p-3 rounded-lg bg-blue-800">
+                🌙 Dark Mode
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Main -->
+    <main class="flex-1">
+
+        <header
+            class="bg-white dark:bg-gray-800 p-4
+                   border-b dark:border-gray-700">
+
+            <button onclick="toggleSidebar()"
+                class="lg:hidden text-2xl">
+                ☰
+            </button>
+
+            <h1 class="inline ml-3 text-xl font-bold">
+                📊 Grades & GPA
+            </h1>
+
+        </header>
+
+
+        <section class="p-4 sm:p-6 lg:p-8">
+
+            <!-- GPA Summary -->
+            <div class="bg-white dark:bg-gray-800
+                        rounded-xl shadow p-6 mb-6">
+
+                <p class="text-gray-500">
+                    Current GPA
+                </p>
+
+                <h2 class="text-5xl font-bold text-blue-600 mt-2">
+                    1.75
+                </h2>
+
+            </div>
+
+
+            <!-- Grades Table -->
+            <div class="bg-white dark:bg-gray-800
+                        rounded-xl shadow overflow-hidden">
+
+                <div class="p-5">
+
+                    <h2 class="text-xl font-bold">
+                        Academic Grades
+                    </h2>
+
+                </div>
+
+                <div class="overflow-x-auto">
+
+                    <table class="w-full min-w-[650px]">
+
+                        <thead class="bg-gray-100 dark:bg-gray-700">
+
+                            <tr>
+
+                                <th class="text-left p-4">
+                                    Subject
+                                </th>
+
+                                <th class="text-left p-4">
+                                    Code
+                                </th>
+
+                                <th class="text-left p-4">
+                                    Units
+                                </th>
+
+                                <th class="text-left p-4">
+                                    Grade
+                                </th>
+
+                                <th class="text-left p-4">
+                                    Status
+                                </th>
+
+                            </tr>
+
+                        </thead>
+
+                        <tbody>
+
+                            <tr class="border-t dark:border-gray-700">
+
+                                <td class="p-4">
+                                    Quantitative Methods
+                                </td>
+
+                                <td class="p-4">
+                                    CIT 204
+                                </td>
+
+                                <td class="p-4">
+                                    3
+                                </td>
+
+                                <td class="p-4 font-bold">
+                                    1.75
+                                </td>
+
+                                <td class="p-4 text-green-600">
+                                    Passed
+                                </td>
+
+                            </tr>
+
+
+                            <tr class="border-t dark:border-gray-700">
+
+                                <td class="p-4">
+                                    Web Development
+                                </td>
+
+                                <td class="p-4">
+                                    IT 202
+                                </td>
+
+                                <td class="p-4">
+                                    3
+                                </td>
+
+                                <td class="p-4 font-bold">
+                                    1.50
+                                </td>
+
+                                <td class="p-4 text-green-600">
+                                    Passed
+                                </td>
+
+                            </tr>
+
+
+                            <tr class="border-t dark:border-gray-700">
+
+                                <td class="p-4">
+                                    Programming 2
+                                </td>
+
+                                <td class="p-4">
+                                    CC 204
+                                </td>
+
+                                <td class="p-4">
+                                    3
+                                </td>
+
+                                <td class="p-4 font-bold">
+                                    2.00
+                                </td>
+
+                                <td class="p-4 text-green-600">
+                                    Passed
+                                </td>
+
+                            </tr>
+
+
+                            <tr class="border-t dark:border-gray-700">
+
+                                <td class="p-4">
+                                    Data Structures
+                                </td>
+
+                                <td class="p-4">
+                                    CC 205
+                                </td>
+
+                                <td class="p-4">
+                                    3
+                                </td>
+
+                                <td class="p-4 font-bold">
+                                    1.75
+                                </td>
+
+                                <td class="p-4 text-green-600">
+                                    Passed
+                                </td>
+
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="/JavaScript FILES/StudentDashboard/script.js"></script>
+
+</body>
+</html>
